@@ -1,0 +1,1666 @@
+{
+  "themes": {
+    "wild_life": [
+      {
+        "fr": "lion",
+        "sw": "simba"
+      },
+      {
+        "fr": "léopard",
+        "sw": "chui"
+      },
+      {
+        "fr": "guépard",
+        "sw": "duma"
+      },
+      {
+        "fr": "éléphant",
+        "sw": "ndovu"
+      },
+      {
+        "fr": "rhinocéros",
+        "sw": "kifaru"
+      },
+      {
+        "fr": "hippopotame",
+        "sw": "kiboko"
+      },
+      {
+        "fr": "zèbre",
+        "sw": "pundamilia"
+      },
+      {
+        "fr": "girafe",
+        "sw": "twiga"
+      },
+      {
+        "fr": "buffalo",
+        "sw": "nyati"
+      },
+      {
+        "fr": "antilope",
+        "sw": "swala"
+      },
+      {
+        "fr": "gnu",
+        "sw": "nyumbu"
+      },
+      {
+        "fr": "singe",
+        "sw": "nyani"
+      },
+      {
+        "fr": "babouin",
+        "sw": "nyani mkubwa"
+      },
+      {
+        "fr": "gorille",
+        "sw": "gorila"
+      },
+      {
+        "fr": "chimpanzé",
+        "sw": "chimpanzi"
+      },
+      {
+        "fr": "hyène",
+        "sw": "fisi"
+      },
+      {
+        "fr": "chauve-souris",
+        "sw": "popo"
+      },
+      {
+        "fr": "python",
+        "sw": "chatu"
+      },
+      {
+        "fr": "cobra",
+        "sw": "kobra"
+      },
+      {
+        "fr": "crocodile",
+        "sw": "mamba"
+      },
+      {
+        "fr": "lézard",
+        "sw": "mjusi"
+      },
+      {
+        "fr": "caméléon",
+        "sw": "kibisa"
+      },
+      {
+        "fr": "grenouille",
+        "sw": "chura"
+      },
+      {
+        "fr": "crapaud",
+        "sw": "chura mkubwa"
+      },
+      {
+        "fr": "perroquet",
+        "sw": "kasuku"
+      },
+      {
+        "fr": "aigle",
+        "sw": "tai"
+      },
+      {
+        "fr": "vautour",
+        "sw": "kozi"
+      },
+      {
+        "fr": "flamant",
+        "sw": "hero"
+      },
+      {
+        "fr": "héron",
+        "sw": "korongo"
+      },
+      {
+        "fr": "autruche",
+        "sw": "mbuni"
+      },
+      {
+        "fr": "pélican",
+        "sw": "pelikani"
+      },
+      {
+        "fr": "poisson",
+        "sw": "samaki"
+      },
+      {
+        "fr": "requin",
+        "sw": "papa"
+      },
+      {
+        "fr": "dauphin",
+        "sw": "pomboo"
+      },
+      {
+        "fr": "baleine",
+        "sw": "nyangumi"
+      },
+      {
+        "fr": "méduse",
+        "sw": "samo"
+      },
+      {
+        "fr": "corail",
+        "sw": "matumbawe"
+      },
+      {
+        "fr": "étoile de mer",
+        "sw": "nyota ya bahari"
+      },
+      {
+        "fr": "crabe",
+        "sw": "kaa"
+      },
+      {
+        "fr": "homard",
+        "sw": "kamba mkubwa"
+      },
+      {
+        "fr": "fourmi",
+        "sw": "siafu"
+      },
+      {
+        "fr": "abeille",
+        "sw": "nyuki"
+      },
+      {
+        "fr": "moustique",
+        "sw": "mbu"
+      },
+      {
+        "fr": "mouche",
+        "sw": "ndege wa taka"
+      },
+      {
+        "fr": "papillon",
+        "sw": "kipepeo"
+      },
+      {
+        "fr": "chenille",
+        "sw": "funza"
+      },
+      {
+        "fr": "araignée",
+        "sw": "buibui"
+      },
+      {
+        "fr": "scorpion",
+        "sw": "nge"
+      },
+      {
+        "fr": "terre",
+        "sw": "ardhi"
+      },
+      {
+        "fr": "sable",
+        "sw": "mchanga"
+      },
+      {
+        "fr": "rocher",
+        "sw": "mwamba"
+      },
+      {
+        "fr": "montagne",
+        "sw": "mlima"
+      },
+      {
+        "fr": "colline",
+        "sw": "kilima"
+      },
+      {
+        "fr": "vallée",
+        "sw": "bonde"
+      },
+      {
+        "fr": "plaine",
+        "sw": "uwanda"
+      },
+      {
+        "fr": "forêt",
+        "sw": "msitu"
+      },
+      {
+        "fr": "savane",
+        "sw": "pori la nyasi"
+      },
+      {
+        "fr": "désert",
+        "sw": "jangwa"
+      },
+      {
+        "fr": "rivière",
+        "sw": "mto"
+      },
+      {
+        "fr": "lac",
+        "sw": "ziwa"
+      },
+      {
+        "fr": "cascade",
+        "sw": "maporomoko ya maji"
+      },
+      {
+        "fr": "océan",
+        "sw": "bahari kuu"
+      },
+      {
+        "fr": "ciel",
+        "sw": "anga"
+      },
+      {
+        "fr": "nuage",
+        "sw": "wingu"
+      },
+      {
+        "fr": "pluie",
+        "sw": "mvua"
+      },
+      {
+        "fr": "neige",
+        "sw": "theluji"
+      },
+      {
+        "fr": "vent",
+        "sw": "upepo"
+      },
+      {
+        "fr": "soleil",
+        "sw": "jua"
+      },
+      {
+        "fr": "lune",
+        "sw": "mwezi"
+      },
+      {
+        "fr": "étoile",
+        "sw": "nyota"
+      },
+      {
+        "fr": "arc-en-ciel",
+        "sw": "upinde wa mvua"
+      },
+      {
+        "fr": "feuille",
+        "sw": "jani"
+      },
+      {
+        "fr": "fleur",
+        "sw": "ua"
+      },
+      {
+        "fr": "herbe",
+        "sw": "nyasi"
+      },
+      {
+        "fr": "arbre",
+        "sw": "mti"
+      },
+      {
+        "fr": "racine",
+        "sw": "mzizi"
+      },
+      {
+        "fr": "branche",
+        "sw": "tawi"
+      },
+      {
+        "fr": "graine",
+        "sw": "mbegu"
+      },
+      {
+        "fr": "fruit",
+        "sw": "tunda"
+      }
+    ],
+    "food": [
+      {
+        "fr": "pain",
+        "sw": "mkate"
+      },
+      {
+        "fr": "riz",
+        "sw": "mchele"
+      },
+      {
+        "fr": "maïs",
+        "sw": "mahindi"
+      },
+      {
+        "fr": "blé",
+        "sw": "ngano"
+      },
+      {
+        "fr": "lait",
+        "sw": "maziwa"
+      },
+      {
+        "fr": "fromage",
+        "sw": "jibini"
+      },
+      {
+        "fr": "beurre",
+        "sw": "siagi"
+      },
+      {
+        "fr": "œuf",
+        "sw": "yai"
+      },
+      {
+        "fr": "viande",
+        "sw": "nyama"
+      },
+      {
+        "fr": "poisson",
+        "sw": "samaki"
+      },
+      {
+        "fr": "poulet",
+        "sw": "kuku"
+      },
+      {
+        "fr": "porc",
+        "sw": "nguruwe"
+      },
+      {
+        "fr": "bœuf",
+        "sw": "ng’ombe"
+      },
+      {
+        "fr": "agneau",
+        "sw": "kondoo"
+      },
+      {
+        "fr": "légume",
+        "sw": "mboga"
+      },
+      {
+        "fr": "carotte",
+        "sw": "karoti"
+      },
+      {
+        "fr": "tomate",
+        "sw": "nyanya"
+      },
+      {
+        "fr": "oignon",
+        "sw": "kitunguu"
+      },
+      {
+        "fr": "ail",
+        "sw": "kitunguu saumu"
+      },
+      {
+        "fr": "poivron",
+        "sw": "pilipili hoho"
+      },
+      {
+        "fr": "chou",
+        "sw": "kabichi"
+      },
+      {
+        "fr": "épinards",
+        "sw": "spinachi"
+      },
+      {
+        "fr": "haricot",
+        "sw": "maharagwe"
+      },
+      {
+        "fr": "pomme de terre",
+        "sw": "viazi"
+      },
+      {
+        "fr": "patate douce",
+        "sw": "viazi vitamu"
+      },
+      {
+        "fr": "banane",
+        "sw": "ndizi"
+      },
+      {
+        "fr": "mangue",
+        "sw": "embe"
+      },
+      {
+        "fr": "ananas",
+        "sw": "nanasi"
+      },
+      {
+        "fr": "orange",
+        "sw": "chungwa"
+      },
+      {
+        "fr": "citron",
+        "sw": "ndimu"
+      },
+      {
+        "fr": "pomme",
+        "sw": "tofaa"
+      },
+      {
+        "fr": "poire",
+        "sw": "pea"
+      },
+      {
+        "fr": "fraise",
+        "sw": "stroberi"
+      },
+      {
+        "fr": "pastèque",
+        "sw": "tikiti maji"
+      },
+      {
+        "fr": "raisin",
+        "sw": "zabibu"
+      },
+      {
+        "fr": "papaye",
+        "sw": "papai"
+      },
+      {
+        "fr": "avocat",
+        "sw": "parachichi"
+      },
+      {
+        "fr": "noix de coco",
+        "sw": "nazi"
+      },
+      {
+        "fr": "sucre",
+        "sw": "sukari"
+      },
+      {
+        "fr": "sel",
+        "sw": "chumvi"
+      },
+      {
+        "fr": "poivre",
+        "sw": "pilipili"
+      },
+      {
+        "fr": "huile",
+        "sw": "mafuta"
+      },
+      {
+        "fr": "vinaigre",
+        "sw": "siki"
+      },
+      {
+        "fr": "épices",
+        "sw": "viungo"
+      },
+      {
+        "fr": "pain grillé",
+        "sw": "mkate wa kukaanga"
+      },
+      {
+        "fr": "sandwich",
+        "sw": "sandwichi"
+      },
+      {
+        "fr": "pizza",
+        "sw": "piza"
+      },
+      {
+        "fr": "pâtes",
+        "sw": "pasta"
+      },
+      {
+        "fr": "soupe",
+        "sw": "sup"
+      },
+      {
+        "fr": "salade",
+        "sw": "saladi"
+      },
+      {
+        "fr": "gâteau",
+        "sw": "keki"
+      },
+      {
+        "fr": "biscuits",
+        "sw": "biskuti"
+      },
+      {
+        "fr": "chocolat",
+        "sw": "chokoleti"
+      },
+      {
+        "fr": "bonbon",
+        "sw": "peremende"
+      },
+      {
+        "fr": "glace",
+        "sw": "barafu"
+      },
+      {
+        "fr": "eau",
+        "sw": "maji"
+      },
+      {
+        "fr": "jus",
+        "sw": "juisi"
+      },
+      {
+        "fr": "café",
+        "sw": "kahawa"
+      },
+      {
+        "fr": "thé",
+        "sw": "chai"
+      },
+      {
+        "fr": "lait chaud",
+        "sw": "maziwa moto"
+      },
+      {
+        "fr": "boisson gazeuse",
+        "sw": "soda"
+      },
+      {
+        "fr": "limonade",
+        "sw": "limau baridi"
+      },
+      {
+        "fr": "bière",
+        "sw": "bia"
+      },
+      {
+        "fr": "vin",
+        "sw": "divai"
+      },
+      {
+        "fr": "cocktail",
+        "sw": "kokteli"
+      },
+      {
+        "fr": "yaourt",
+        "sw": "mtindi"
+      },
+      {
+        "fr": "porridge",
+        "sw": "uji"
+      },
+      {
+        "fr": "beignets",
+        "sw": "mandazi"
+      },
+      {
+        "fr": "pain au chocolat",
+        "sw": "mkate wa chokoleti"
+      },
+      {
+        "fr": "croissant",
+        "sw": "krosoni"
+      },
+      {
+        "fr": "crêpe",
+        "sw": "krep"
+      },
+      {
+        "fr": "miel",
+        "sw": "asali"
+      },
+      {
+        "fr": "compote",
+        "sw": "kompoti"
+      },
+      {
+        "fr": "purée",
+        "sw": "puree"
+      },
+      {
+        "fr": "ragout",
+        "sw": "mtu"
+      },
+      {
+        "fr": "saucisse",
+        "sw": "soseji"
+      },
+      {
+        "fr": "omelette",
+        "sw": "omeleti"
+      },
+      {
+        "fr": "céréales",
+        "sw": "nafaka"
+      },
+      {
+        "fr": "graines",
+        "sw": "mbegu"
+      },
+      {
+        "fr": "noix",
+        "sw": "korosho"
+      },
+      {
+        "fr": "arachides",
+        "sw": "karanga"
+      }
+    ],
+    "home": [
+      {
+        "fr": "maison",
+        "sw": "nyumba"
+      },
+      {
+        "fr": "appartement",
+        "sw": "ghorofa"
+      },
+      {
+        "fr": "pièce",
+        "sw": "chumba"
+      },
+      {
+        "fr": "salon",
+        "sw": "sebuleni"
+      },
+      {
+        "fr": "chambre",
+        "sw": "chumba cha kulala"
+      },
+      {
+        "fr": "cuisine",
+        "sw": "jiko"
+      },
+      {
+        "fr": "salle à manger",
+        "sw": "chumba cha chakula"
+      },
+      {
+        "fr": "salle de bain",
+        "sw": "bafu"
+      },
+      {
+        "fr": "toilettes",
+        "sw": "choo"
+      },
+      {
+        "fr": "couloir",
+        "sw": "korido"
+      },
+      {
+        "fr": "porte",
+        "sw": "mlango"
+      },
+      {
+        "fr": "fenêtre",
+        "sw": "dirisha"
+      },
+      {
+        "fr": "mur",
+        "sw": "ukuta"
+      },
+      {
+        "fr": "plafond",
+        "sw": "dari"
+      },
+      {
+        "fr": "sol",
+        "sw": "sakafu"
+      },
+      {
+        "fr": "toit",
+        "sw": "paa"
+      },
+      {
+        "fr": "jardin",
+        "sw": "bustani"
+      },
+      {
+        "fr": "garage",
+        "sw": "gereji"
+      },
+      {
+        "fr": "balcon",
+        "sw": "baraza"
+      },
+      {
+        "fr": "escaliers",
+        "sw": "ngazi"
+      },
+      {
+        "fr": "meuble",
+        "sw": "samani"
+      },
+      {
+        "fr": "chaise",
+        "sw": "kiti"
+      },
+      {
+        "fr": "table",
+        "sw": "meza"
+      },
+      {
+        "fr": "canapé",
+        "sw": "sofa"
+      },
+      {
+        "fr": "fauteuil",
+        "sw": "kiti cha mkono"
+      },
+      {
+        "fr": "lit",
+        "sw": "kitanda"
+      },
+      {
+        "fr": "matelas",
+        "sw": "godoro"
+      },
+      {
+        "fr": "oreiller",
+        "sw": "mto"
+      },
+      {
+        "fr": "couverture",
+        "sw": "blanketi"
+      },
+      {
+        "fr": "drap",
+        "sw": "shuka"
+      },
+      {
+        "fr": "armoire",
+        "sw": "kabati"
+      },
+      {
+        "fr": "étagère",
+        "sw": "rafu"
+      },
+      {
+        "fr": "tiroir",
+        "sw": "droo"
+      },
+      {
+        "fr": "lampe",
+        "sw": "taa"
+      },
+      {
+        "fr": "ampoule",
+        "sw": "balbu"
+      },
+      {
+        "fr": "prise",
+        "sw": "soketi"
+      },
+      {
+        "fr": "interrupteur",
+        "sw": "swichi"
+      },
+      {
+        "fr": "rideau",
+        "sw": "pazia"
+      },
+      {
+        "fr": "tapis",
+        "sw": "zulia"
+      },
+      {
+        "fr": "miroir",
+        "sw": "kioo"
+      },
+      {
+        "fr": "horloge",
+        "sw": "saa ya ukutani"
+      },
+      {
+        "fr": "tableau",
+        "sw": "picha ya ukutani"
+      },
+      {
+        "fr": "plante",
+        "sw": "mmea"
+      },
+      {
+        "fr": "ustensiles",
+        "sw": "vifaa vya jikoni"
+      },
+      {
+        "fr": "casserole",
+        "sw": "sufuria"
+      },
+      {
+        "fr": "poêle",
+        "sw": "kikaango"
+      },
+      {
+        "fr": "assiette",
+        "sw": "sahani"
+      },
+      {
+        "fr": "verre",
+        "sw": "glasi"
+      },
+      {
+        "fr": "tasse",
+        "sw": "kikombe"
+      },
+      {
+        "fr": "cuillère",
+        "sw": "kijiko"
+      },
+      {
+        "fr": "fourchette",
+        "sw": "foketi"
+      },
+      {
+        "fr": "couteau",
+        "sw": "kisu"
+      },
+      {
+        "fr": "bol",
+        "sw": "bakuli"
+      },
+      {
+        "fr": "planche à découper",
+        "sw": "bao la kukatia"
+      },
+      {
+        "fr": "réfrigérateur",
+        "sw": "friji"
+      },
+      {
+        "fr": "congélateur",
+        "sw": "friza"
+      },
+      {
+        "fr": "four",
+        "sw": "jiko la umeme"
+      },
+      {
+        "fr": "micro-ondes",
+        "sw": "maikrowevu"
+      },
+      {
+        "fr": "bouilloire",
+        "sw": "chaynik"
+      },
+      {
+        "fr": "grille-pain",
+        "sw": "toaster"
+      },
+      {
+        "fr": "machine à laver",
+        "sw": "mashine ya kufua"
+      },
+      {
+        "fr": "sèche-linge",
+        "sw": "mashine ya kukausha"
+      },
+      {
+        "fr": "aspirateur",
+        "sw": "mashine ya kusafisha"
+      },
+      {
+        "fr": "balai",
+        "sw": "fagio"
+      },
+      {
+        "fr": "serpillière",
+        "sw": "kitambaa cha kufutia sakafu"
+      },
+      {
+        "fr": "seau",
+        "sw": "ndoo"
+      },
+      {
+        "fr": "pelle",
+        "sw": "koleo"
+      },
+      {
+        "fr": "fer à repasser",
+        "sw": "pasi"
+      },
+      {
+        "fr": "planche à repasser",
+        "sw": "bao la kupiga pasi"
+      },
+      {
+        "fr": "poubelle",
+        "sw": "takataka"
+      },
+      {
+        "fr": "lessive",
+        "sw": "sabuni ya kufulia"
+      },
+      {
+        "fr": "savon",
+        "sw": "sabuni"
+      },
+      {
+        "fr": "éponge",
+        "sw": "sponji"
+      },
+      {
+        "fr": "serviette",
+        "sw": "taulo"
+      },
+      {
+        "fr": "torchon",
+        "sw": "kitambaa cha jikoni"
+      },
+      {
+        "fr": "balcon",
+        "sw": "baraza"
+      },
+      {
+        "fr": "climatisation",
+        "sw": "kipoza hewa"
+      },
+      {
+        "fr": "chauffage",
+        "sw": "kipasha joto"
+      }
+    ],
+    "travel": [
+      {
+        "fr": "aéroport",
+        "sw": "uwanja wa ndege"
+      },
+      {
+        "fr": "gare",
+        "sw": "stendi ya treni"
+      },
+      {
+        "fr": "station de bus",
+        "sw": "stendi ya basi"
+      },
+      {
+        "fr": "hôtel",
+        "sw": "hoteli"
+      },
+      {
+        "fr": "restaurant",
+        "sw": "mgahawa"
+      },
+      {
+        "fr": "café",
+        "sw": "kahawa"
+      },
+      {
+        "fr": "plage",
+        "sw": "ufukwe"
+      },
+      {
+        "fr": "montagne",
+        "sw": "mlima"
+      },
+      {
+        "fr": "forêt",
+        "sw": "msitu"
+      },
+      {
+        "fr": "rivière",
+        "sw": "mto"
+      },
+      {
+        "fr": "lac",
+        "sw": "ziwa"
+      },
+      {
+        "fr": "mer",
+        "sw": "bahari"
+      },
+      {
+        "fr": "océan",
+        "sw": "bahari kuu"
+      },
+      {
+        "fr": "ville",
+        "sw": "mji"
+      },
+      {
+        "fr": "village",
+        "sw": "kijiji"
+      },
+      {
+        "fr": "pays",
+        "sw": "nchi"
+      },
+      {
+        "fr": "carte",
+        "sw": "ramani"
+      },
+      {
+        "fr": "guide",
+        "sw": "mwangalizi"
+      },
+      {
+        "fr": "touriste",
+        "sw": "mtalii"
+      },
+      {
+        "fr": "voyage",
+        "sw": "safari"
+      },
+      {
+        "fr": "valise",
+        "sw": "suti"
+      },
+      {
+        "fr": "sac à dos",
+        "sw": "begi la mgongoni"
+      },
+      {
+        "fr": "passeport",
+        "sw": "pasipoti"
+      },
+      {
+        "fr": "billet",
+        "sw": "tiketi"
+      },
+      {
+        "fr": "visa",
+        "sw": "visa"
+      },
+      {
+        "fr": "douane",
+        "sw": "forodha"
+      },
+      {
+        "fr": "contrôle de sécurité",
+        "sw": "ukaguzi wa usalama"
+      },
+      {
+        "fr": "embarquer",
+        "sw": "kupanda"
+      },
+      {
+        "fr": "atterrir",
+        "sw": "kutua"
+      },
+      {
+        "fr": "départ",
+        "sw": "kuondoka"
+      },
+      {
+        "fr": "arrivée",
+        "sw": "kufika"
+      },
+      {
+        "fr": "retard",
+        "sw": "kuchelewa"
+      },
+      {
+        "fr": "bagage",
+        "sw": "mzigo"
+      },
+      {
+        "fr": "hôte",
+        "sw": "mwenyeji"
+      },
+      {
+        "fr": "réservation",
+        "sw": "uhifadhi"
+      },
+      {
+        "fr": "clé",
+        "sw": "funguo"
+      },
+      {
+        "fr": "ascenseur",
+        "sw": "lifti"
+      },
+      {
+        "fr": "réception",
+        "sw": "mapokezi"
+      },
+      {
+        "fr": "chambre",
+        "sw": "chumba"
+      },
+      {
+        "fr": "lit",
+        "sw": "kitanda"
+      },
+      {
+        "fr": "toilettes",
+        "sw": "choo"
+      },
+      {
+        "fr": "douche",
+        "sw": "bafu"
+      },
+      {
+        "fr": "taxi",
+        "sw": "teksi"
+      },
+      {
+        "fr": "bus",
+        "sw": "basi"
+      },
+      {
+        "fr": "train",
+        "sw": "treni"
+      },
+      {
+        "fr": "avion",
+        "sw": "ndege"
+      },
+      {
+        "fr": "bateau",
+        "sw": "meli"
+      },
+      {
+        "fr": "vélo",
+        "sw": "baiskeli"
+      },
+      {
+        "fr": "voiture",
+        "sw": "gari"
+      },
+      {
+        "fr": "route",
+        "sw": "barabara"
+      },
+      {
+        "fr": "pont",
+        "sw": "daraja"
+      },
+      {
+        "fr": "tunnel",
+        "sw": "handaki"
+      },
+      {
+        "fr": "station-service",
+        "sw": "kituo cha mafuta"
+      },
+      {
+        "fr": "parking",
+        "sw": "maegesho"
+      },
+      {
+        "fr": "carte routière",
+        "sw": "ramani ya barabara"
+      },
+      {
+        "fr": "carrefour",
+        "sw": "makutano"
+      },
+      {
+        "fr": "feu de signalisation",
+        "sw": "taa za barabarani"
+      },
+      {
+        "fr": "panneau",
+        "sw": "bango"
+      },
+      {
+        "fr": "embouteillage",
+        "sw": "foleni"
+      },
+      {
+        "fr": "voyager",
+        "sw": "kusafiri"
+      },
+      {
+        "fr": "visiter",
+        "sw": "kutembelea"
+      },
+      {
+        "fr": "explorer",
+        "sw": "kuchunguza"
+      },
+      {
+        "fr": "photographier",
+        "sw": "kupiga picha"
+      },
+      {
+        "fr": "nager",
+        "sw": "kuogelea"
+      },
+      {
+        "fr": "faire du shopping",
+        "sw": "kununua"
+      },
+      {
+        "fr": "manger",
+        "sw": "kula"
+      },
+      {
+        "fr": "boire",
+        "sw": "kunywa"
+      },
+      {
+        "fr": "danser",
+        "sw": "kucheza muziki"
+      },
+      {
+        "fr": "chanter",
+        "sw": "kuimba"
+      },
+      {
+        "fr": "fêter",
+        "sw": "kusherehekea"
+      },
+      {
+        "fr": "se reposer",
+        "sw": "kupumzika"
+      },
+      {
+        "fr": "découvrir",
+        "sw": "kugundua"
+      },
+      {
+        "fr": "profiter",
+        "sw": "kufurahia"
+      },
+      {
+        "fr": "planifier",
+        "sw": "kupanga"
+      },
+      {
+        "fr": "réserver",
+        "sw": "kuhifadhi"
+      },
+      {
+        "fr": "préparer",
+        "sw": "kuandaa"
+      },
+      {
+        "fr": "emporter",
+        "sw": "kubeba"
+      },
+      {
+        "fr": "partir",
+        "sw": "kuondoka"
+      },
+      {
+        "fr": "revenir",
+        "sw": "kurudi"
+      },
+      {
+        "fr": "changer de l’argent",
+        "sw": "kubadilisha pesa"
+      },
+      {
+        "fr": "demander le chemin",
+        "sw": "kuuliza njia"
+      },
+      {
+        "fr": "trouver",
+        "sw": "kupata"
+      }
+    ],
+    "verbs": [
+      {
+        "fr": "manger",
+        "sw": "kula"
+      },
+      {
+        "fr": "boire",
+        "sw": "kunywa"
+      },
+      {
+        "fr": "aller",
+        "sw": "kwenda"
+      },
+      {
+        "fr": "venir",
+        "sw": "kuja"
+      },
+      {
+        "fr": "voir",
+        "sw": "kuona"
+      },
+      {
+        "fr": "entendre",
+        "sw": "kusikia"
+      },
+      {
+        "fr": "parler",
+        "sw": "kusema"
+      },
+      {
+        "fr": "lire",
+        "sw": "kusoma"
+      },
+      {
+        "fr": "écrire",
+        "sw": "kuandika"
+      },
+      {
+        "fr": "jouer",
+        "sw": "kucheza"
+      },
+      {
+        "fr": "faire",
+        "sw": "kufanya"
+      },
+      {
+        "fr": "cuisiner",
+        "sw": "kupika"
+      },
+      {
+        "fr": "dormir",
+        "sw": "kulala"
+      },
+      {
+        "fr": "se réveiller",
+        "sw": "kuamka"
+      },
+      {
+        "fr": "marcher",
+        "sw": "kutembea"
+      },
+      {
+        "fr": "courir",
+        "sw": "kukimbia"
+      },
+      {
+        "fr": "nager",
+        "sw": "kuogelea"
+      },
+      {
+        "fr": "acheter",
+        "sw": "kununua"
+      },
+      {
+        "fr": "vendre",
+        "sw": "kuuza"
+      },
+      {
+        "fr": "payer",
+        "sw": "kulipa"
+      },
+      {
+        "fr": "prendre",
+        "sw": "kuchukua"
+      },
+      {
+        "fr": "apporter",
+        "sw": "kuleta"
+      },
+      {
+        "fr": "mettre",
+        "sw": "kueka"
+      },
+      {
+        "fr": "retirer",
+        "sw": "kutoa"
+      },
+      {
+        "fr": "ouvrir",
+        "sw": "kufungua"
+      },
+      {
+        "fr": "fermer",
+        "sw": "kufunga"
+      },
+      {
+        "fr": "commencer",
+        "sw": "kuanza"
+      },
+      {
+        "fr": "finir",
+        "sw": "kumaliza"
+      },
+      {
+        "fr": "aider",
+        "sw": "kusaidia"
+      },
+      {
+        "fr": "demander",
+        "sw": "kuuliza"
+      },
+      {
+        "fr": "répondre",
+        "sw": "kujibu"
+      },
+      {
+        "fr": "attendre",
+        "sw": "kusubiri"
+      },
+      {
+        "fr": "essayer",
+        "sw": "kujaribu"
+      },
+      {
+        "fr": "préférer",
+        "sw": "kupendelea"
+      },
+      {
+        "fr": "vouloir",
+        "sw": "kutaka"
+      },
+      {
+        "fr": "pouvoir",
+        "sw": "kuweza"
+      },
+      {
+        "fr": "savoir",
+        "sw": "kujua"
+      },
+      {
+        "fr": "comprendre",
+        "sw": "kuelewa"
+      },
+      {
+        "fr": "penser",
+        "sw": "kufikiri"
+      },
+      {
+        "fr": "croire",
+        "sw": "kuamini"
+      },
+      {
+        "fr": "apprendre",
+        "sw": "kujifunza"
+      },
+      {
+        "fr": "enseigner",
+        "sw": "kufundisha"
+      },
+      {
+        "fr": "travailler",
+        "sw": "kufanya kazi"
+      },
+      {
+        "fr": "étudier",
+        "sw": "kusoma masomo"
+      },
+      {
+        "fr": "nettoyer",
+        "sw": "kusafisha"
+      },
+      {
+        "fr": "laver",
+        "sw": "kuosha"
+      },
+      {
+        "fr": "balayer",
+        "sw": "kufagia"
+      },
+      {
+        "fr": "coudre",
+        "sw": "kushona"
+      },
+      {
+        "fr": "réparer",
+        "sw": "kutengeneza"
+      },
+      {
+        "fr": "casser",
+        "sw": "kuvunja"
+      },
+      {
+        "fr": "construire",
+        "sw": "kujenga"
+      },
+      {
+        "fr": "porter",
+        "sw": "kubeba"
+      },
+      {
+        "fr": "conduire",
+        "sw": "kuendesha"
+      },
+      {
+        "fr": "voyager",
+        "sw": "kusafiri"
+      },
+      {
+        "fr": "retourner",
+        "sw": "kurudi"
+      },
+      {
+        "fr": "rester",
+        "sw": "kubaki"
+      },
+      {
+        "fr": "habiter",
+        "sw": "kuishi"
+      },
+      {
+        "fr": "s’asseoir",
+        "sw": "kukaa"
+      },
+      {
+        "fr": "se lever",
+        "sw": "kusimama"
+      },
+      {
+        "fr": "rire",
+        "sw": "kucheka"
+      },
+      {
+        "fr": "pleurer",
+        "sw": "kulia"
+      },
+      {
+        "fr": "aimer",
+        "sw": "kupenda"
+      },
+      {
+        "fr": "détester",
+        "sw": "kuchukia"
+      },
+      {
+        "fr": "avoir besoin",
+        "sw": "kuhitaji"
+      },
+      {
+        "fr": "regarder",
+        "sw": "kutazama"
+      },
+      {
+        "fr": "écouter",
+        "sw": "kusikiliza"
+      },
+      {
+        "fr": "téléphoner",
+        "sw": "kupiga simu"
+      },
+      {
+        "fr": "prendre une photo",
+        "sw": "kupiga picha"
+      },
+      {
+        "fr": "se laver",
+        "sw": "kuoga"
+      },
+      {
+        "fr": "se brosser les dents",
+        "sw": "kupiga mswaki"
+      },
+      {
+        "fr": "préparer",
+        "sw": "kuandaa"
+      },
+      {
+        "fr": "garder",
+        "sw": "kuhifadhi"
+      },
+      {
+        "fr": "envoyer",
+        "sw": "kutuma"
+      },
+      {
+        "fr": "recevoir",
+        "sw": "kupokea"
+      },
+      {
+        "fr": "chercher",
+        "sw": "kutafuta"
+      },
+      {
+        "fr": "trouver",
+        "sw": "kupata"
+      },
+      {
+        "fr": "amener",
+        "sw": "kuleta"
+      },
+      {
+        "fr": "quitter",
+        "sw": "kuondoka"
+      },
+      {
+        "fr": "entrer",
+        "sw": "kuingia"
+      },
+      {
+        "fr": "sortir",
+        "sw": "kutoka"
+      },
+      {
+        "fr": "payer en espèces",
+        "sw": "kulipa taslimu"
+      },
+      {
+        "fr": "payer par carte",
+        "sw": "kulipa kwa kadi"
+      },
+      {
+        "fr": "économiser",
+        "sw": "kuhifadhi pesa"
+      },
+      {
+        "fr": "dépenser",
+        "sw": "kutumia"
+      },
+      {
+        "fr": "inviter",
+        "sw": "kualika"
+      },
+      {
+        "fr": "accueillir",
+        "sw": "kukaribisha"
+      },
+      {
+        "fr": "attacher",
+        "sw": "kufunga kamba"
+      },
+      {
+        "fr": "détacher",
+        "sw": "kufungua kamba"
+      },
+      {
+        "fr": "envoyer un message",
+        "sw": "kutuma ujumbe"
+      },
+      {
+        "fr": "répondre à un message",
+        "sw": "kujibu ujumbe"
+      },
+      {
+        "fr": "se reposer",
+        "sw": "kupumzika"
+      },
+      {
+        "fr": "danser",
+        "sw": "kucheza muziki"
+      },
+      {
+        "fr": "chanter",
+        "sw": "kuimba"
+      }
+    ]
+  }
+}

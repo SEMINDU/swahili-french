@@ -1,0 +1,17 @@
+{
+  "name": "swfr-balena",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Swahili ↔ French matching game (balena-ready)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
